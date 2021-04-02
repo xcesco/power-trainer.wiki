@@ -5,13 +5,13 @@ Go to `~/git/power-trainer` and I configured jhipster via docker with the follow
 
 To pull the latest JHipster Docker image:
 ```
-docker image pull jhipster/jhipster
+docker image pull jhipster/jhipster:v7.0.0-beta.1
 ```
 
 To execute a container with the pulled image and to used it for this project
 
 ```
-docker container run --name jhipster-power-trainer -v ${PWD}:/home/jhipster/app -v ~/.m2:/home/jhipster/.m2 -p 8080:8080 -p 9000:9000 -p 3001:3001 -d -t jhipster/jhipster
+docker container run --name jhipster-power-trainer -v ${PWD}:/home/jhipster/app -v ~/.m2:/home/jhipster/.m2 -p 8080:8080 -p 9000:9000 -p 3001:3001 -d -t jhipster/jhipster:v7.0.0-beta.1
 ```
 
 To enter in the shell of created container `docker container exec -it jhipster-power-trainer bash`
