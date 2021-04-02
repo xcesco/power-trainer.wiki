@@ -11,7 +11,7 @@ docker image pull jhipster/jhipster
 To execute a container with the pulled image and to used it for this project
 
 ```
-docker container run --name jhipster-power-trainer -v ~/jhipster:/home/jhipster/app -v ~/.m2:/home/jhipster/.m2 -p 8080:8080 -p 9000:9000 -p 3001:3001 -d -t jhipster/jhipster
+docker container run --name jhipster-power-trainer -v ${PWD}:/home/jhipster/app -v ~/.m2:/home/jhipster/.m2 -p 8080:8080 -p 9000:9000 -p 3001:3001 -d -t jhipster/jhipster
 ```
 
 To enter in the shell of created container `docker container exec -it jhipster-power-trainer bash`
