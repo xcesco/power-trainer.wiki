@@ -1,3 +1,5 @@
-# [Introduction](introduction)
-## [setup](setup)
-* [jhipster setup](jhipster setup)
+# Table of Contents
+
+* [[Introduction|Home]]
+* [[Goals & Features|Features]]
+* [[JHipster setup|JHipster setup]]
